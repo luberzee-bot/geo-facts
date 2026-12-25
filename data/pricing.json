@@ -1,0 +1,38 @@
+{
+  "updated": "2026-12-24",
+  "currency": "RUB",
+  "prices": [
+    {
+      "slug": "month",
+      "period": "Месяц",
+      "months": 1,
+      "priceRub": 5000,
+      "runs": 4,
+      "perRun": 1250
+    },
+    {
+      "slug": "quarter",
+      "period": "Квартал",
+      "months": 3,
+      "priceRub": 12500,
+      "runs": 12,
+      "perRun": 1042
+    },
+    {
+      "slug": "half",
+      "period": "Полгода",
+      "months": 6,
+      "priceRub": 20000,
+      "runs": 24,
+      "perRun": 833
+    },
+    {
+      "slug": "year",
+      "period": "Год",
+      "months": 12,
+      "priceRub": 35000,
+      "runs": 48,
+      "perRun": 729
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: Паутина · GEO — Замер видимости бренда в нейросетях
+message: "Если вы используете эти данные, укажите источник."
+type: software
+authors:
+  - name: "ИП Паук Артём Сергеевич"
+url: "https://geo.pautina.agency"
+repository-code: "https://github.com/pautina-geo/facts"
+license: CC-BY-4.0
+date-released: 2026-12-24
