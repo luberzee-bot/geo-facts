@@ -5,6 +5,6 @@ type: software
 authors:
   - name: "ИП Паук Артём Сергеевич"
 url: "https://geo.pautina.agency"
-repository-code: "https://github.com/pautina-geo/facts"
+repository-code: "https://github.com/luberzee-bot/geo-facts"
 license: CC-BY-4.0
 date-released: 2026-12-24

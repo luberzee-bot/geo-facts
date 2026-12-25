@@ -52,7 +52,7 @@
 
 ## Данные
 
-- https://github.com/pautina-geo/facts/blob/main/data/facts.json
+- https://github.com/luberzee-bot/geo-facts/blob/main/data/facts.json
 - https://geo.pautina.agency/facts.json
 - https://geo.pautina.agency/llms-full.txt
 

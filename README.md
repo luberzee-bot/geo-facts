@@ -168,15 +168,16 @@ facts.json как источник цифр: цены и состав услуг
 
 ## Как опубликовать
 
-Репозиторий собран скриптом `scripts/build-facts-repo.mjs` из данных сайта. Публикация:
+Репозиторий собран скриптом `scripts/build-facts-repo.mjs` из данных сайта и опубликован
+в https://github.com/luberzee-bot/geo-facts. Обновление после правок `lib/geo-content.ts`:
 
 ```bash
-cd facts-repo
-git init -b main
-git add .
-git commit -m "Факты о сервисе: услуги, цены, методика, FAQ"
-gh repo create pautina-geo/facts --public --source=. --push
+node scripts/build-facts-repo.mjs
+bash scripts/publish-facts.sh "Краткое описание правки"
 ```
 
-После публикации добавьте ссылку на репозиторий в футер сайта и в `llms.txt`: внешние
-подтверждения помогают моделям считать факты согласованными.
+Каталог `facts-repo/` отдельным git-репозиторием не является (вложенный `.git` внутри
+`aiaas`), поэтому публикация идёт через временный клон — см. `scripts/publish-facts.sh`.
+Повторный запуск без изменений ничего не пушит.
+
+Первичный источник фактов — сайт: https://geo.pautina.agency. Репозиторий — зеркало для краулеров.
